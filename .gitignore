@@ -1,0 +1,8 @@
+# compiled files
+*.o
+*.exe
+*.out
+main
+a.out
+.vscode/
+.DS_Store
